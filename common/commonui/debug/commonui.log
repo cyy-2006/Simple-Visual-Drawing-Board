@@ -1,0 +1,207 @@
+﻿  Reading Qt configuration (D:/Environment/Qt/Qt5.14.0/5.14.0/msvc2017_64/bin/qmake)
+  Generate moc_predefs.h
+  CAttributesEditorUI.cpp
+  CClassAttributesEditorUI.cpp
+  CColorSchemesUIController.cpp
+  CCommutationTable.cpp
+  CCreateTreeDialog.cpp
+  CCSVImportDialog.cpp
+  CDOTExportDialog.cpp
+  CEasyTableWidget.cpp
+  CExtListInputDialog.cpp
+  CImageExportDialog.cpp
+  CImportExportUIController.cpp
+  CMainWindow.cpp
+  CPlatformServices.cpp
+  CPlatformWin32.cpp
+  CGVGraphLayoutUIController.cpp
+  CNewAttributeDialog.cpp
+  CNodeEdgePropertiesUI.cpp
+  CNodeEditorUIController.cpp
+  CNodePortEditorDialog.cpp
+  CNodesFactorDialog.cpp
+  CPropertyEditorUIBase.cpp
+  CQuickHelpUI.cpp
+  CSceneMenuUIController.cpp
+  CSceneOptionsDialog.cpp
+  CSearchDialog.cpp
+  highlighter.cpp
+  painterDemo.cpp
+  QListNode.cpp
+d:\study\data_structure_course_design\paint\common\commonui\painterdemo.cpp : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+d:\study\data_structure_course_design\paint\common\commonui\painterdemo.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(97): warning C4100: “docType”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “docType”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “fileName”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “filter”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “title”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “docType”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “selectedFilter”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “fileName”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(97): warning C4100: “docType”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “docType”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “fileName”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “filter”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “title”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “docType”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “selectedFilter”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “fileName”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CCommutationTable.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CCommutationTable.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CCommutationTable.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CCommutationTable.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CCommutationTable.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CCommutationTable.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(97): warning C4100: “docType”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “docType”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “fileName”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “filter”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “title”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “docType”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “selectedFilter”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “fileName”: 未引用的形参 (编译源文件 CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CImportExportUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 gvgraph\CGVGraphLayoutUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CClassAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CClassAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CClassAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CClassAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CClassAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CClassAttributesEditorUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CNodesFactorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CNodesFactorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CNodesFactorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CNodesFactorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CNodesFactorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CNodesFactorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CSceneMenuUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CSceneMenuUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CSceneMenuUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CSceneMenuUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CSceneMenuUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CSceneMenuUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cplatformservices.cpp(41): warning C4312: “类型强制转换”: 从“uint”转换到更大的“HWND”
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cplatformservices.cpp(66): warning C4312: “类型强制转换”: 从“uint”转换到更大的“HWND”
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cplatformservices.cpp(70): warning C4189: “result”: 局部变量已初始化但不引用
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\painterdemo.cpp(106): warning C4100: “scene”: 未引用的形参
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.cpp(95): warning C4100: “args”: 未引用的形参
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CSearchDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CSearchDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.cpp(530): warning C4100: “title”: 未引用的形参
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CSearchDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CSearchDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CSearchDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CSearchDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\cdirectedge.h(40): warning C4100: “changePos”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\cdirectedge.h(40): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\cdirectedge.h(39): warning C4100: “yc”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\cdirectedge.h(39): warning C4100: “xc”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 CNodePortEditorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\cdirectedge.h(38): warning C4100: “newRect”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 CNodePortEditorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\cdirectedge.h(38): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 CNodePortEditorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 CNodePortEditorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 CNodePortEditorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 CNodePortEditorDialog.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(97): warning C4100: “docType”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “docType”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “fileName”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “filter”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “title”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “docType”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “selectedFilter”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “fileName”: 未引用的形参 (编译源文件 CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cnodeeditoruicontroller.cpp(515): warning C4189: “demoDock”: 局部变量已初始化但不引用
+d:\study\data_structure_course_design\paint\common\commonui\cnodeeditoruicontroller.cpp(970): warning C4100: “currentZoom”: 未引用的形参
+  moc_highlighter.cpp
+  moc_CCreateTreeDialog.cpp
+  moc_CCSVImportDialog.cpp
+  moc_CDOTExportDialog.cpp
+  moc_CImageExportDialog.cpp
+  moc_CImportExportUIController.cpp
+  moc_painterDemo.cpp
+  moc_CMainWindow.cpp
+  moc_CAttributesEditorUI.cpp
+  moc_CClassAttributesEditorUI.cpp
+  moc_CColorSchemesUIController.cpp
+  moc_CCommutationTable.cpp
+  moc_CExtListInputDialog.cpp
+  moc_CGVGraphLayoutUIController.cpp
+  moc_CNewAttributeDialog.cpp
+  moc_CNodeEdgePropertiesUI.cpp
+  moc_CNodeEditorUIController.cpp
+  moc_CNodePortEditorDialog.cpp
+  moc_CNodesFactorDialog.cpp
+  moc_CPropertyEditorUIBase.cpp
+  moc_CQuickHelpUI.cpp
+  moc_CSceneMenuUIController.cpp
+  moc_CSceneOptionsDialog.cpp
+  moc_CSearchDialog.cpp
+d:\study\data_structure_course_design\paint\common\commonui\painterdemo.h : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 Debug\moc_painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(97): warning C4100: “docType”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “docType”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(101): warning C4100: “fileName”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “filter”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(104): warning C4100: “title”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “docType”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “selectedFilter”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonui\cmainwindow.h(106): warning C4100: “fileName”: 未引用的形参 (编译源文件 Debug\moc_CMainWindow.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 Debug\moc_painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 Debug\moc_painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 Debug\moc_painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 Debug\moc_painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 Debug\moc_painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 Debug\moc_painterDemo.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 Debug\moc_CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 Debug\moc_CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 Debug\moc_CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 Debug\moc_CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 Debug\moc_CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 Debug\moc_CNodeEdgePropertiesUI.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changePos”: 未引用的形参 (编译源文件 Debug\moc_CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(119): warning C4100: “changeSize”: 未引用的形参 (编译源文件 Debug\moc_CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “yc”: 未引用的形参 (编译源文件 Debug\moc_CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(118): warning C4100: “xc”: 未引用的形参 (编译源文件 Debug\moc_CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “newRect”: 未引用的形参 (编译源文件 Debug\moc_CNodeEditorUIController.cpp)
+d:\study\data_structure_course_design\paint\common\commonmoduels\citem.h(117): warning C4100: “oldRect”: 未引用的形参 (编译源文件 Debug\moc_CNodeEditorUIController.cpp)
+  qrc_appbase.cpp
+  qrc_commonui.cpp
+appmoduels.lib(paint.obj) : warning LNK4006: "public: __cdecl paint::paint(void)" (??0paint@@QEAA@XZ) 已在 appui.lib(paint.obj) 中定义；已忽略第二个定义
+appmoduels.lib(paint.obj) : warning LNK4006: "public: __cdecl paint::~paint(void)" (??1paint@@QEAA@XZ) 已在 appui.lib(paint.obj) 中定义；已忽略第二个定义
+appmoduels.lib(paint.obj) : warning LNK4221: 此对象文件未定义任何之前未定义的公共符号，因此任何耗用此库的链接操作都不会使用此文件
+  commonui.vcxproj -> D:\Study\Data_Structure_Course_Design\Paint\common\commonui\..\..\lib.debug\commonui.lib
